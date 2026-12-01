@@ -1,45 +1,72 @@
 {
-  "capturedAt": "2026-11-30T11:31:40.692Z",
-  "checkedAt": "2026-11-30T11:31:40.692Z",
+  "capturedAt": "2026-12-01T01:58:25.111Z",
+  "checkedAt": "2026-12-01T01:58:25.111Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-11-30T11:31:40.692Z"
+      "checkedAt": "2026-12-01T01:58:25.111Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-11-30T11:31:40.692Z"
+      "checkedAt": "2026-12-01T01:58:25.111Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-11-30T11:31:40.692Z"
+      "checkedAt": "2026-12-01T01:58:25.111Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-11-30T11:31:40.692Z"
+      "checkedAt": "2026-12-01T01:58:25.111Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-11-30T11:31:40.692Z"
+      "checkedAt": "2026-12-01T01:58:25.111Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-11-30T11:31:40.692Z"
+      "checkedAt": "2026-12-01T01:58:25.111Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-11-30T11:31:40.692Z"
+      "checkedAt": "2026-12-01T01:58:25.111Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-11-30T11:31:40.692Z"
+      "checkedAt": "2026-12-01T01:58:25.111Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-11-30T11:31:40.692Z"
+      "checkedAt": "2026-12-01T01:58:25.111Z"
     }
   },
   "entries": [
+    {
+      "id": "claude-v2.1.333",
+      "product": "claude",
+      "version": "2.1.333",
+      "date": "2026-12-01",
+      "publishedAt": "2026-11-30T22:30:49Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "highlights": [
+        "Added REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository's default branch",
+        "Added the ability for Claude to stop one running agent of a workflow while the others continue",
+        "Gateway: Added error.details.error_code: spend_limit_reached to the 429 for a user's reached spend limit"
+      ],
+      "firstSeenAt": "2026-12-01T01:58:25.111Z",
+      "digest": "5c85ea516d3cee0f3136798f0806ce02230c8f547e26e0300c2bd2ab6c596633",
+      "guide": {
+        "kind": "ai",
+        "title": "支持代码审查文件REVIEW.md",
+        "summary": "在/code-review功能中新增对REVIEW.md文件的支持：本地代码审查现在会遵循仓库默认分支上的REVIEW.md文件。",
+        "audience": "Claude Code用户",
+        "action": "在/code-review中启用对REVIEW.md文件的支持",
+        "basis": "Added REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository's default branch",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "ollama-v0.40.19",
       "product": "ollama",
