@@ -1,45 +1,124 @@
 {
-  "capturedAt": "2026-12-01T19:13:10.238Z",
-  "checkedAt": "2026-12-01T19:13:10.238Z",
+  "capturedAt": "2026-12-02T15:38:09.487Z",
+  "checkedAt": "2026-12-02T15:38:09.487Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-01T19:13:10.238Z"
+      "checkedAt": "2026-12-02T15:38:09.487Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-01T19:13:10.238Z"
+      "checkedAt": "2026-12-02T15:38:09.487Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-01T19:13:10.238Z"
+      "checkedAt": "2026-12-02T15:38:09.487Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-01T19:13:10.238Z"
+      "checkedAt": "2026-12-02T15:38:09.487Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-01T19:13:10.238Z"
+      "checkedAt": "2026-12-02T15:38:09.487Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-01T19:13:10.238Z"
+      "checkedAt": "2026-12-02T15:38:09.487Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-01T19:13:10.238Z"
+      "checkedAt": "2026-12-02T15:38:09.487Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-01T19:13:10.238Z"
+      "checkedAt": "2026-12-02T15:38:09.487Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-01T19:13:10.238Z"
+      "checkedAt": "2026-12-02T15:38:09.487Z"
     }
   },
   "entries": [
+    {
+      "id": "codex-rust-v0.173.0",
+      "product": "codex",
+      "version": "0.173.0",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T02:16:28Z",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+      "highlights": [
+        "Custom status lines can align items left, center, or right, or spread them across the terminal width.",
+        "Terminal Markdown now renders multiline labels on Mermaid flowchart arrows, labeled underbraces in display equations, and \\widetilde over a single character.",
+        "Codex shares MCP connections by default and supports older local servers that require initialize as their first request."
+      ],
+      "firstSeenAt": "2026-12-02T15:38:09.487Z",
+      "digest": "e753bf8ca501d7911fd0c6e235e5e82a7f41dd258692294fd56c3ebfe400d33b",
+      "guide": {
+        "kind": "ai",
+        "title": "状态行可自定义对齐方式",
+        "summary": "自定义状态行可以将项目左对齐、居中对齐或右对齐，或者将它们跨终端宽度分布。",
+        "audience": "Codex CLI 用户",
+        "action": "自定义状态行的对齐方式，选择左、中或右对齐，或跨终端宽度分布。",
+        "basis": "Custom status lines can align items left, center, or right, or spread them across the terminal width.",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
+    {
+      "id": "claude-v2.1.334",
+      "product": "claude",
+      "version": "2.1.334",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-01T22:12:28Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "highlights": [
+        "Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237)",
+        "Windows: Added /desktop and claude --desktop on Arm computers",
+        "Added an Auto-compact window row to /config to see and change the size that /autocompact sets"
+      ],
+      "firstSeenAt": "2026-12-02T15:38:09.487Z",
+      "digest": "27e40597447da9af0cd7d3bf22919a7d916340d5c8377360ac9564b9626909b2",
+      "guide": {
+        "kind": "ai",
+        "title": "新增模型搜索功能",
+        "summary": "在模型列表超过25个时，/model 页面新增搜索框，支持按名称和模型ID搜索；按 ↓ 键和 s、数字键进行导航（anthropics/claude-code#99239）（anthropics/claude-code#107237）",
+        "audience": "Claude Code 用户",
+        "action": "在模型列表超过25个时，通过 /model 页面的搜索框按名称或模型ID查找模型",
+        "basis": "Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237)",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
+    {
+      "id": "glm-2026-12-02",
+      "product": "glm",
+      "date": "2026-12-02",
+      "version": "",
+      "publishedAt": null,
+      "url": "https://docs.bigmodel.cn/cn/update/new-releases#2026-12-02",
+      "highlights": [
+        "GLM-5.4 模型 API 上线"
+      ],
+      "firstSeenAt": "2026-12-02T15:38:09.487Z",
+      "digest": "4f278c5b93c522bd13ed90f4f38d605aad7ece084f01fe1f40209220dd0f0819",
+      "guide": {
+        "kind": "ai",
+        "title": "GLM-5.4 模型 API 正式上线",
+        "summary": "GLM-5.4 模型 API 已正式上线，支持 OpenAI Chat Completion / Response 与 Anthropic Message 协议接入。",
+        "audience": "智谱 GLM 用户",
+        "action": "启用 GLM-5.4 模型 API 接入 OpenAI Chat Completion / Response 与 Anthropic Message 协议",
+        "basis": "GLM-5.4 模型 API 上线。支持 OpenAI Chat Completion / Response 与 Anthropic Message 协议接入",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "claude-v2.1.333",
       "product": "claude",
