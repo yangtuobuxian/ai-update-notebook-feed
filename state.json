@@ -1,45 +1,72 @@
 {
-  "capturedAt": "2026-12-02T15:38:09.487Z",
-  "checkedAt": "2026-12-02T15:38:09.487Z",
+  "capturedAt": "2026-12-03T18:09:07.919Z",
+  "checkedAt": "2026-12-03T18:09:07.919Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-02T15:38:09.487Z"
+      "checkedAt": "2026-12-03T18:09:07.919Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-02T15:38:09.487Z"
+      "checkedAt": "2026-12-03T18:09:07.919Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-02T15:38:09.487Z"
+      "checkedAt": "2026-12-03T18:09:07.919Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-02T15:38:09.487Z"
+      "checkedAt": "2026-12-03T18:09:07.919Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-02T15:38:09.487Z"
+      "checkedAt": "2026-12-03T18:09:07.919Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-02T15:38:09.487Z"
+      "checkedAt": "2026-12-03T18:09:07.919Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-02T15:38:09.487Z"
+      "checkedAt": "2026-12-03T18:09:07.919Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-02T15:38:09.487Z"
+      "checkedAt": "2026-12-03T18:09:07.919Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-02T15:38:09.487Z"
+      "checkedAt": "2026-12-03T18:09:07.919Z"
     }
   },
   "entries": [
+    {
+      "id": "claude-v2.1.335",
+      "product": "claude",
+      "version": "2.1.335",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T00:17:36Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "highlights": [
+        "Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans",
+        "Added Tab completion for /model, /effort, /mcp, /advisor, /tui and /color arguments; in these and the /plugin and /config menus, Enter runs what you typed unless you arrow to a row",
+        "Added click to view: in fullscreen outside VS Code, in a git repository and a window 110 columns or wider, click a file path in a reply or tool row to see the file beside the chat, at the line named"
+      ],
+      "firstSeenAt": "2026-12-03T18:09:07.919Z",
+      "digest": "04486645cc382c0d5247bb2994a420908c032aa33fe7c36072022432cdb6b449",
+      "guide": {
+        "kind": "ai",
+        "title": "新增远程MCP服务器添加功能",
+        "summary": "在付费计划中，新增了`claude mcp add --web`命令，允许通过终端将远程MCP服务器作为claude.ai的连接器添加。",
+        "audience": "Claude Code用户",
+        "action": "使用`claude mcp add --web`命令在终端中添加远程MCP服务器作为claude.ai的连接器",
+        "basis": "Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "codex-rust-v0.173.0",
       "product": "codex",
