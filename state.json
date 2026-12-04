@@ -1,45 +1,125 @@
 {
-  "capturedAt": "2026-12-03T18:09:07.919Z",
-  "checkedAt": "2026-12-03T18:09:07.919Z",
+  "capturedAt": "2026-12-04T09:40:34.647Z",
+  "checkedAt": "2026-12-04T09:40:34.647Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-03T18:09:07.919Z"
+      "checkedAt": "2026-12-04T09:40:34.647Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-03T18:09:07.919Z"
+      "checkedAt": "2026-12-04T09:40:34.647Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-03T18:09:07.919Z"
+      "checkedAt": "2026-12-04T09:40:34.647Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-03T18:09:07.919Z"
+      "checkedAt": "2026-12-04T09:40:34.647Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-03T18:09:07.919Z"
+      "checkedAt": "2026-12-04T09:40:34.647Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-03T18:09:07.919Z"
+      "checkedAt": "2026-12-04T09:40:34.647Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-03T18:09:07.919Z"
+      "checkedAt": "2026-12-04T09:40:34.647Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-03T18:09:07.919Z"
+      "checkedAt": "2026-12-04T09:40:34.647Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-03T18:09:07.919Z"
+      "checkedAt": "2026-12-04T09:40:34.647Z"
     }
   },
   "entries": [
+    {
+      "id": "ollama-v0.40.21",
+      "product": "ollama",
+      "version": "0.40.21",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T03:20:31Z",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+      "highlights": [
+        "Alibaba's new Qwen4-35B-A3B is now available.",
+        "build: add sm120 to cuda woa preset by @sarahwu185 in https://github.com/ollama/ollama/pull/20138",
+        "llama.cpp: version bump b12973 by @dhiltgen in https://github.com/ollama/ollama/pull/20145",
+        "docs: document licenses field in show api by @mintlify[bot] in https://github.com/ollama/ollama/pull/20125"
+      ],
+      "firstSeenAt": "2026-12-04T09:40:34.647Z",
+      "digest": "63d79953f45092ceb90441209fe50c157add939dee55d9e9909584625bb5b618",
+      "guide": {
+        "kind": "pending",
+        "title": "Ollama 发布 0.40.21",
+        "summary": "官方已发布这个版本，中文细节待补充。",
+        "audience": "Ollama 用户。",
+        "action": "打开这条记录附带的官方发布说明，查看当时的使用条件。"
+      },
+      "attempts": 1,
+      "nextTry": 1796380834647,
+      "attemptFormat": 5
+    },
+    {
+      "id": "codex-rust-v0.174.0",
+      "product": "codex",
+      "version": "0.174.0",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T02:05:06Z",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "highlights": [
+        "Start a Cloud chat with codex --cloud, or reopen one with codex resume --cloud. Use --env <ENV_ID> to choose an environment for a new chat. The terminal also remembers the environment you select for each project.",
+        "Browse local and connected Cloud tasks together in the Agent Command Center. With features.tui_workspace enabled, you can dock and resize the task list beside a full-screen conversation on wide terminals.",
+        "Review /diff beside your chat and open file citations with the entire cited line range highlighted. Supported terminals also preview local Markdown images directly in replies."
+      ],
+      "firstSeenAt": "2026-12-04T09:40:34.647Z",
+      "digest": "2c402686a2436faee3d1568bcf275508d62819498863835c477b52c7cf0de1f9",
+      "guide": {
+        "kind": "ai",
+        "title": "支持云聊天和环境选择",
+        "summary": "可以通过 codex --cloud 启动云聊天，或使用 codex resume --cloud 重新打开现有聊天。使用 --env <ENV_ID> 指定新聊天的环境。终端会记住每个项目选择的环境。",
+        "audience": "Codex CLI 用户",
+        "action": "使用 codex --cloud 启动云聊天",
+        "basis": "Start a Cloud chat with codex --cloud, or reopen one with codex resume --cloud. Use --env <ENV_ID> to choose an environment for a new chat. The terminal also remembers the environment you select for each project.",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
+    {
+      "id": "claude-v2.1.336",
+      "product": "claude",
+      "version": "2.1.336",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-03T20:16:11Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "highlights": [
+        "Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console",
+        "Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console",
+        "Added identity provider sign-in for an Amazon Bedrock proxy in Enterprise Admin Console organizations: run /login, once an admin has registered the /gateway-sign-in/callback address"
+      ],
+      "firstSeenAt": "2026-12-04T09:40:34.647Z",
+      "digest": "81d907a08b2260e4e01e71bba514b127aae7998d81d006fcfb78cf6f3638f45d",
+      "guide": {
+        "kind": "ai",
+        "title": "Claude Code 新增组织管理功能",
+        "summary": "Claude Code 的设置中新增了钩子（hooks）和状态行，这些设置是从 Anthropic 的企业管理员控制台中组织管理的，包括已保存的钩子。",
+        "audience": "Claude Code 用户",
+        "action": "在 Anthropic 的企业管理员控制台中管理组织，并将相关设置应用到 Claude Code 的设置中。",
+        "basis": "Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "claude-v2.1.335",
       "product": "claude",
@@ -62,6 +142,30 @@
         "action": "使用`claude mcp add --web`命令在终端中添加远程MCP服务器作为claude.ai的连接器",
         "basis": "Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans",
         "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
+    {
+      "id": "qwen-479aad624a0c93775df3",
+      "product": "qwen",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "date": "2026-12-03",
+      "dateBasis": "card",
+      "publishedAt": null,
+      "version": "",
+      "highlights": [
+        "Qwen4-35B-A3B 官方模型卡"
+      ],
+      "firstSeenAt": "2026-12-04T09:40:34.647Z",
+      "digest": "91b61c3a507933be5ecd08a171624f9b2899025701793399d14e596669a8cf02",
+      "guide": {
+        "kind": "catalog",
+        "title": "Qwen4-35B-A3B 官方模型卡",
+        "summary": "Qwen 的官方模型仓库收录了 Qwen4-35B-A3B，模型卡标注的任务为图文输入、文本输出。可在原文查看使用示例和许可条件。",
+        "audience": "关注Qwen 模型的读者。",
+        "action": "打开官方模型卡，核对模型标识、许可和使用示例。"
       },
       "attempts": 0,
       "nextTry": 0,
@@ -167,6 +271,34 @@
         "audience": "Claude Code用户",
         "action": "在/code-review中启用对REVIEW.md文件的支持",
         "basis": "Added REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository's default branch",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
+    {
+      "id": "ollama-v0.40.20",
+      "product": "ollama",
+      "version": "0.40.20",
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-28T23:06:39Z",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
+      "highlights": [
+        "Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows.",
+        "Chats on Apple silicon now retain restore points by @jmorganca in #20012",
+        "Faster Inkling speculative decoding for batched requests on Apple silicon by @dhiltgen in #20016",
+        "Gemma 4 now respects larger image budgets by @jaingaurav in #20054"
+      ],
+      "firstSeenAt": "2026-12-04T09:40:34.647Z",
+      "digest": "23a709fea3d17d4244080378d6d9f617c2424781d4bf8bb46e7cc15e31a82cd1",
+      "guide": {
+        "kind": "ai",
+        "title": "Medgemma 2 是 Google 最先进的医疗 AI 开源模型",
+        "summary": "Medgemma 2 是 Google 最先进的医疗 AI 开源模型，专为实际临床工作流程设计。",
+        "audience": "Medgemma 2 适用于医疗领域，适合医生、研究人员和医疗AI开发者使用",
+        "action": "访问 Google 的 Medgemma 2 模型页面以获取最新版本和使用说明",
+        "basis": "Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows.",
         "format": 5
       },
       "attempts": 0,
@@ -726,6 +858,32 @@
         "audience": "Ollama 用户",
         "action": "启用 claude now 功能以应用 Claude Code 模型的输出令牌限制",
         "basis": "ollama launch claude now applies the model's output token limit for Claude Code, so cloud models no longer run into the 128k default cap",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
+    {
+      "id": "kimi-2026-11",
+      "product": "kimi",
+      "date": "2026-11",
+      "version": "",
+      "publishedAt": null,
+      "url": "https://platform.kimi.com/docs/changelog#2026%E5%B9%B411%E6%9C%88",
+      "highlights": [
+        "托管智能体新增 GitHub 仓库资源",
+        "托管智能体新增项目 Webhook"
+      ],
+      "firstSeenAt": "2026-12-04T09:40:34.647Z",
+      "digest": "637fb22c5dbde827f7d386a168f3ff6d007f98de36af40b3271048ef14640aba",
+      "guide": {
+        "kind": "ai",
+        "title": "Kimi 支持挂载 GitHub 仓库资源",
+        "summary": "托管智能体新增 GitHub 仓库资源。创建会话或触发器时，可以挂载公开或私有 GitHub 仓库，并指定分支、完整 commit SHA 和挂载路径。智能体可以直接读取代码、修改文件并运行测试，适用于代码审查、问题修复和代码迁移等任务。",
+        "audience": "Kimi 用户",
+        "action": "在创建会话或触发器时，挂载公开或私有 GitHub 仓库并指定分支、完整 commit SHA 和挂载路径。",
+        "basis": "托管智能体新增 GitHub 仓库资源。创建会话或触发器时，可以挂载公开或私有 GitHub 仓库，并指定分支、完整 commit SHA 和挂载路径。智能体可以直接读取代码、修改文件并运行测试，适用于代码审查、问题修复和代码迁移等任务。",
         "format": 5
       },
       "attempts": 0,
