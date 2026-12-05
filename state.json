@@ -1,45 +1,72 @@
 {
-  "capturedAt": "2026-12-04T19:02:28.167Z",
-  "checkedAt": "2026-12-04T19:02:28.167Z",
+  "capturedAt": "2026-12-05T01:47:31.017Z",
+  "checkedAt": "2026-12-05T01:47:31.017Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-04T19:02:28.167Z"
+      "checkedAt": "2026-12-05T01:47:31.017Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-04T19:02:28.167Z"
+      "checkedAt": "2026-12-05T01:47:31.017Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-04T19:02:28.167Z"
+      "checkedAt": "2026-12-05T01:47:31.017Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-04T19:02:28.167Z"
+      "checkedAt": "2026-12-05T01:47:31.017Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-04T19:02:28.167Z"
+      "checkedAt": "2026-12-05T01:47:31.017Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-04T19:02:28.167Z"
+      "checkedAt": "2026-12-05T01:47:31.017Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-04T19:02:28.167Z"
+      "checkedAt": "2026-12-05T01:47:31.017Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-04T19:02:28.167Z"
+      "checkedAt": "2026-12-05T01:47:31.017Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-04T19:02:28.167Z"
+      "checkedAt": "2026-12-05T01:47:31.017Z"
     }
   },
   "entries": [
+    {
+      "id": "claude-v2.1.337",
+      "product": "claude",
+      "version": "2.1.337",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-04T19:25:32Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "highlights": [
+        "Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key, a spinner for a running Progress, and clickable file paths in a mod's Markdown",
+        "Added /plugin install <git address> in the terminal: type or paste a git@, https:// or owner/repo address to install a plugin and use it right away",
+        "Added picture cards for mods: in the terminal, a Button can hold Box and Image elements as one control"
+      ],
+      "firstSeenAt": "2026-12-05T01:47:31.017Z",
+      "digest": "d06bb238d976c75fd706f4fec41b395feb150bdd9c99eed86d1e59edf7687760",
+      "guide": {
+        "kind": "ai",
+        "title": "Claude Code 新增功能：滚动面板、取消绑定快捷键、进度指示器和可点击文件路径",
+        "summary": "为模组面板添加了 overflowY=\"scroll\" 属性，取消了 ui.key 中的 chords 绑定，新增了运行中的进度指示器 spinner，以及在模组 Markdown 中显示可点击的文件路径。",
+        "audience": "Claude Code 用户",
+        "action": "在模组 Markdown 中显示可点击的文件路径",
+        "basis": "Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key, a spinner for a running Progress, and clickable file paths in a mod's Markdown",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "ollama-v0.40.21",
       "product": "ollama",
@@ -62,8 +89,8 @@
         "audience": "Ollama 用户。",
         "action": "打开这条记录附带的官方发布说明，查看当时的使用条件。"
       },
-      "attempts": 2,
-      "nextTry": 1796418148167,
+      "attempts": 3,
+      "nextTry": 1796449651017,
       "attemptFormat": 5
     },
     {
