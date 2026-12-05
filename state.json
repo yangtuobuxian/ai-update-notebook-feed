@@ -1,42 +1,42 @@
 {
-  "capturedAt": "2026-12-05T01:47:31.017Z",
-  "checkedAt": "2026-12-05T01:47:31.017Z",
+  "capturedAt": "2026-12-05T10:40:02.020Z",
+  "checkedAt": "2026-12-05T10:40:02.020Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-05T01:47:31.017Z"
+      "checkedAt": "2026-12-05T10:40:02.020Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-05T01:47:31.017Z"
+      "checkedAt": "2026-12-05T10:40:02.020Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-05T01:47:31.017Z"
+      "checkedAt": "2026-12-05T10:40:02.020Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-05T01:47:31.017Z"
+      "checkedAt": "2026-12-05T10:40:02.020Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-05T01:47:31.017Z"
+      "checkedAt": "2026-12-05T10:40:02.020Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-05T01:47:31.017Z"
+      "checkedAt": "2026-12-05T10:40:02.020Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-05T01:47:31.017Z"
+      "checkedAt": "2026-12-05T10:40:02.020Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-05T01:47:31.017Z"
+      "checkedAt": "2026-12-05T10:40:02.020Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-05T01:47:31.017Z"
+      "checkedAt": "2026-12-05T10:40:02.020Z"
     }
   },
   "entries": [
@@ -89,8 +89,8 @@
         "audience": "Ollama 用户。",
         "action": "打开这条记录附带的官方发布说明，查看当时的使用条件。"
       },
-      "attempts": 3,
-      "nextTry": 1796449651017,
+      "attempts": 4,
+      "nextTry": 1796496002020,
       "attemptFormat": 5
     },
     {
