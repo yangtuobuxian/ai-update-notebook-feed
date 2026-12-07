@@ -1,45 +1,72 @@
 {
-  "capturedAt": "2026-12-07T08:03:13.324Z",
-  "checkedAt": "2026-12-07T08:03:13.324Z",
+  "capturedAt": "2026-12-07T21:51:18.520Z",
+  "checkedAt": "2026-12-07T21:51:18.520Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-07T08:03:13.324Z"
+      "checkedAt": "2026-12-07T21:51:18.520Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-07T08:03:13.324Z"
+      "checkedAt": "2026-12-07T21:51:18.520Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-07T08:03:13.324Z"
+      "checkedAt": "2026-12-07T21:51:18.520Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-07T08:03:13.324Z"
+      "checkedAt": "2026-12-07T21:51:18.520Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-07T08:03:13.324Z"
+      "checkedAt": "2026-12-07T21:51:18.520Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-07T08:03:13.324Z"
+      "checkedAt": "2026-12-07T21:51:18.520Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-07T08:03:13.324Z"
+      "checkedAt": "2026-12-07T21:51:18.520Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-07T08:03:13.324Z"
+      "checkedAt": "2026-12-07T21:51:18.520Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-07T08:03:13.324Z"
+      "checkedAt": "2026-12-07T21:51:18.520Z"
     }
   },
   "entries": [
+    {
+      "id": "claude-v2.1.339",
+      "product": "claude",
+      "version": "2.1.339",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-07T21:23:46Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "highlights": [
+        "Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry",
+        "Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy",
+        "Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to turn the dialog off (anthropics/claude-code#113656)"
+      ],
+      "firstSeenAt": "2026-12-07T21:51:18.520Z",
+      "digest": "46b7bc540c21f5dacacc5415668b4aeb590e22740eb26f43220817f44d43a9be",
+      "guide": {
+        "kind": "ai",
+        "title": "新增 Haiku 5.5 模型至 Bedrock、Vertex 和 Foundry 平台",
+        "summary": "Claude Code 已将 Haiku 5.5 模型添加至 Bedrock、Vertex 和 Foundry 平台的 /model 菜单中。",
+        "audience": "Claude Code 用户",
+        "action": "在 Bedrock、Vertex 和 Foundry 平台的 /model 菜单中添加 Haiku 5.5 模型",
+        "basis": "Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "claude-v2.1.337",
       "product": "claude",
@@ -89,8 +116,8 @@
         "audience": "Ollama 用户。",
         "action": "打开这条记录附带的官方发布说明，查看当时的使用条件。"
       },
-      "attempts": 6,
-      "nextTry": 1796665872691,
+      "attempts": 7,
+      "nextTry": 1796766678520,
       "attemptFormat": 5
     },
     {
