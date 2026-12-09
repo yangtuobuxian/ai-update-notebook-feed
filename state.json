@@ -1,45 +1,72 @@
 {
-  "capturedAt": "2026-12-09T05:41:22.621Z",
-  "checkedAt": "2026-12-09T05:41:22.621Z",
+  "capturedAt": "2026-12-09T20:53:22.964Z",
+  "checkedAt": "2026-12-09T20:53:22.964Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-09T05:41:22.621Z"
+      "checkedAt": "2026-12-09T20:53:22.964Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-09T05:41:22.621Z"
+      "checkedAt": "2026-12-09T20:53:22.964Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-09T05:41:22.621Z"
+      "checkedAt": "2026-12-09T20:53:22.964Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-09T05:41:22.621Z"
+      "checkedAt": "2026-12-09T20:53:22.964Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-09T05:41:22.621Z"
+      "checkedAt": "2026-12-09T20:53:22.964Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-09T05:41:22.621Z"
+      "checkedAt": "2026-12-09T20:53:22.964Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-09T05:41:22.621Z"
+      "checkedAt": "2026-12-09T20:53:22.964Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-09T05:41:22.621Z"
+      "checkedAt": "2026-12-09T20:53:22.964Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-09T05:41:22.621Z"
+      "checkedAt": "2026-12-09T20:53:22.964Z"
     }
   },
   "entries": [
+    {
+      "id": "claude-v2.1.341",
+      "product": "claude",
+      "version": "2.1.341",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-09T20:25:55Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "highlights": [
+        "Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token",
+        "Fixed sessions starting in auto mode when \"defaultMode\": \"default\" is at the top level of your managed or user settings; they now start in manual mode",
+        "Fixed plugins and skills from your claude.ai account not syncing when DISABLE_TELEMETRY or DO_NOT_TRACK is set, or when your editor's telemetry is off in VS Code"
+      ],
+      "firstSeenAt": "2026-12-09T20:53:22.964Z",
+      "digest": "df13272656e8bc5aa6cc6838e2ac018517f132b77fc1d409fd2535820aab88e9",
+      "guide": {
+        "kind": "ai",
+        "title": "新增自定义请求头辅助工具",
+        "summary": "新增 customHeadersHelper，一个设置项，用于为命令添加 HTTP 请求头，适用于需要短生命周期令牌的网关。",
+        "audience": "Claude Code 用户",
+        "action": "启用 customHeadersHelper 设置项以添加 HTTP 请求头",
+        "basis": "Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "codex-rust-v0.175.0",
       "product": "codex",
