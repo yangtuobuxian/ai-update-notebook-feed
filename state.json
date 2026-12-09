@@ -1,45 +1,99 @@
 {
-  "capturedAt": "2026-12-08T20:23:31.438Z",
-  "checkedAt": "2026-12-08T20:23:31.438Z",
+  "capturedAt": "2026-12-09T05:41:22.621Z",
+  "checkedAt": "2026-12-09T05:41:22.621Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-08T20:23:31.438Z"
+      "checkedAt": "2026-12-09T05:41:22.621Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-08T20:23:31.438Z"
+      "checkedAt": "2026-12-09T05:41:22.621Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-08T20:23:31.438Z"
+      "checkedAt": "2026-12-09T05:41:22.621Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-08T20:23:31.438Z"
+      "checkedAt": "2026-12-09T05:41:22.621Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-08T20:23:31.438Z"
+      "checkedAt": "2026-12-09T05:41:22.621Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-08T20:23:31.438Z"
+      "checkedAt": "2026-12-09T05:41:22.621Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-08T20:23:31.438Z"
+      "checkedAt": "2026-12-09T05:41:22.621Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-08T20:23:31.438Z"
+      "checkedAt": "2026-12-09T05:41:22.621Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-08T20:23:31.438Z"
+      "checkedAt": "2026-12-09T05:41:22.621Z"
     }
   },
   "entries": [
+    {
+      "id": "codex-rust-v0.175.0",
+      "product": "codex",
+      "version": "0.175.0",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T01:53:45Z",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "highlights": [
+        "Run Cloud tasks from scripts with codex exec --cloud, resume existing Cloud threads, and stream results as JSON.",
+        "/diff now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory.",
+        "Set tui.max_conversation_width in config.toml to limit the width of conversations and the prompt box on wide terminals."
+      ],
+      "firstSeenAt": "2026-12-09T05:41:22.621Z",
+      "digest": "d419ee735c27afe4ed89de0bdf497e4288ee82ec92cbc2a636906486f0ab147f",
+      "guide": {
+        "kind": "ai",
+        "title": "Codex CLI 新增云任务支持",
+        "summary": "通过 codex exec --cloud 命令可以从脚本运行云任务，恢复现有云线程并以 JSON 格式流式传输结果。",
+        "audience": "Codex CLI 用户",
+        "action": "使用 codex exec --cloud 命令从脚本运行云任务",
+        "basis": "Run Cloud tasks from scripts with codex exec --cloud, resume existing Cloud threads, and stream results as JSON.",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
+    {
+      "id": "claude-v2.1.340",
+      "product": "claude",
+      "version": "2.1.340",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-08T22:05:51Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "highlights": [
+        "Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization",
+        "Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials",
+        "Added warnings when a plugin that your organization set up can't be installed, and when claude -p can't save its transcript"
+      ],
+      "firstSeenAt": "2026-12-09T05:41:22.621Z",
+      "digest": "19b757b1e6c01627b4d4b09f3da9b3a786bb3a917113784dc7aecea8a4ab94d9",
+      "guide": {
+        "kind": "ai",
+        "title": "新增 lockedEffortLevel 设置项",
+        "summary": "为管理设置添加 lockedEffortLevel，使管理员可以锁定其组织的 effort level。",
+        "audience": "Claude Code 产品用户",
+        "action": "在管理设置中启用 lockedEffortLevel 以锁定组织的 effort level",
+        "basis": "Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "claude-v2.1.339",
       "product": "claude",
@@ -110,14 +164,16 @@
       "firstSeenAt": "2026-12-04T09:40:34.647Z",
       "digest": "63d79953f45092ceb90441209fe50c157add939dee55d9e9909584625bb5b618",
       "guide": {
-        "kind": "pending",
-        "title": "Ollama 发布 0.40.21",
-        "summary": "官方已发布这个版本，中文细节待补充。",
-        "audience": "Ollama 用户。",
-        "action": "打开这条记录附带的官方发布说明，查看当时的使用条件。"
+        "kind": "ai",
+        "title": "Qwen4-35B-A3B 模型正式发布",
+        "summary": "Alibaba 旗下的 Qwen4-35B-A3B 模型现已正式发布，该模型支持多种任务场景，包括但不限于自然语言处理、代码生成和多轮对话理解。用户可根据具体使用需求选择是否启用该模型。",
+        "audience": "Ollama 用户",
+        "action": "在 Ollama 的模型列表中选择 Qwen4-35B-A3B 模型以启用该模型。",
+        "basis": "Alibaba's new Qwen4-35B-A3B is now available.",
+        "format": 5
       },
-      "attempts": 7,
-      "nextTry": 1796766678520,
+      "attempts": 0,
+      "nextTry": 0,
       "attemptFormat": 5
     },
     {
