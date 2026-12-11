@@ -1,45 +1,99 @@
 {
-  "capturedAt": "2026-12-10T09:33:15.735Z",
-  "checkedAt": "2026-12-10T09:33:15.735Z",
+  "capturedAt": "2026-12-11T03:24:12.570Z",
+  "checkedAt": "2026-12-11T03:24:12.570Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-10T09:33:15.735Z"
+      "checkedAt": "2026-12-11T03:24:12.570Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-10T09:33:15.735Z"
+      "checkedAt": "2026-12-11T03:24:12.570Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-10T09:33:15.735Z"
+      "checkedAt": "2026-12-11T03:24:12.570Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-10T09:33:15.735Z"
+      "checkedAt": "2026-12-11T03:24:12.570Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-10T09:33:15.735Z"
+      "checkedAt": "2026-12-11T03:24:12.570Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-10T09:33:15.735Z"
+      "checkedAt": "2026-12-11T03:24:12.570Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-10T09:33:15.735Z"
+      "checkedAt": "2026-12-11T03:24:12.570Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-10T09:33:15.735Z"
+      "checkedAt": "2026-12-11T03:24:12.570Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-10T09:33:15.735Z"
+      "checkedAt": "2026-12-11T03:24:12.570Z"
     }
   },
   "entries": [
+    {
+      "id": "codex-rust-v0.177.0",
+      "product": "codex",
+      "version": "0.177.0",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T00:32:06Z",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+      "highlights": [
+        "Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete.",
+        "Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state.",
+        "Use numeric counts such as 3w and 2dd in Vim mode, alongside new P, X, and S bindings."
+      ],
+      "firstSeenAt": "2026-12-11T03:24:12.570Z",
+      "digest": "e711fb4947cf503a450d1bebca5e5ca329b1c33819f0cbe627dc8fc0934963bc",
+      "guide": {
+        "kind": "ai",
+        "title": "Codex CLI 支持通过 /plugins 命令搜索已安装的 ChatGPT 插件",
+        "summary": "在 Cloud 上搜索已安装的 ChatGPT 插件，并使用 autocomplete 提及它们。",
+        "audience": "Codex CLI 用户",
+        "action": "通过 /plugins 命令搜索已安装的 ChatGPT 插件",
+        "basis": "Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete.",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
+    {
+      "id": "claude-v2.1.345",
+      "product": "claude",
+      "version": "2.1.345",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-10T22:04:55Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "highlights": [
+        "Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again",
+        "Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code",
+        "Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in /fast"
+      ],
+      "firstSeenAt": "2026-12-11T03:24:12.570Z",
+      "digest": "ea32ff19f68cc2307d815a60aafed60313b51332b8736fb0dfca856762957056",
+      "guide": {
+        "kind": "ai",
+        "title": "支持失败或停止的工作流恢复",
+        "summary": "新增一种方式，可以恢复失败或已停止的工作流：在 /workflows 路径下按 p 键。已完成的 Agent 不会再次运行。",
+        "audience": "Claude Code 用户",
+        "action": "在 /workflows 路径下按 p 键以恢复失败或停止的工作流",
+        "basis": "Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "claude-v2.1.341",
       "product": "claude",
