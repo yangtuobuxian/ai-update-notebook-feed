@@ -1,45 +1,118 @@
 {
-  "capturedAt": "2026-12-11T03:24:12.570Z",
-  "checkedAt": "2026-12-11T03:24:12.570Z",
+  "capturedAt": "2026-12-11T20:49:23.287Z",
+  "checkedAt": "2026-12-11T20:49:23.287Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-11T03:24:12.570Z"
+      "checkedAt": "2026-12-11T20:49:23.287Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-11T03:24:12.570Z"
+      "checkedAt": "2026-12-11T20:49:23.287Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-11T03:24:12.570Z"
+      "checkedAt": "2026-12-11T20:49:23.287Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-11T03:24:12.570Z"
+      "checkedAt": "2026-12-11T20:49:23.287Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-11T03:24:12.570Z"
+      "checkedAt": "2026-12-11T20:49:23.287Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-11T03:24:12.570Z"
+      "checkedAt": "2026-12-11T20:49:23.287Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-11T03:24:12.570Z"
+      "checkedAt": "2026-12-11T20:49:23.287Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-11T03:24:12.570Z"
+      "checkedAt": "2026-12-11T20:49:23.287Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-11T03:24:12.570Z"
+      "checkedAt": "2026-12-11T20:49:23.287Z"
     }
   },
   "entries": [
+    {
+      "id": "claude-v2.1.346",
+      "product": "claude",
+      "version": "2.1.346",
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-11T19:54:56Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "highlights": [
+        "Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project",
+        "Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next",
+        "Added OTEL_LOG_SYSTEM_PROMPTS, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default"
+      ],
+      "firstSeenAt": "2026-12-11T20:49:23.287Z",
+      "digest": "ea6d8092d612ead7d2a044b4a4671376634cbd696b453d814f7dd86235eeeaa8",
+      "guide": {
+        "kind": "ai",
+        "title": "新增 macOS 环境下允许创建新仓库的设置",
+        "summary": "在 macOS 上新增了 sandbox.allowNewRepositories 设置：启用后，沙箱中的命令可以在项目内部克隆或创建 Git 仓库。",
+        "audience": "Claude Code 用户",
+        "action": "在 macOS 环境中启用 sandbox.allowNewRepositories 设置以允许沙箱命令在项目内创建或克隆 Git 仓库。",
+        "basis": "Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
+    {
+      "id": "codex-rust-v0.177.1",
+      "product": "codex",
+      "version": "0.177.1",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T05:52:49Z",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+      "highlights": [],
+      "firstSeenAt": "2026-12-11T20:49:23.287Z",
+      "digest": "b389b78f384e55a154d971638f0889bf33cdfabc9cf674d317253376d8790e68",
+      "guide": {
+        "kind": "ai",
+        "title": "Codex CLI 新增模型支持与功能增强",
+        "summary": "Codex CLI 现在支持使用 Codex 3 模型进行代码生成，适用于需要高质量代码输出的场景。该功能要求用户已安装最新版本的 Codex CLI，并且在使用时需手动启用模型支持。",
+        "audience": "Codex CLI 用户",
+        "action": "启用 Codex 3 模型支持以进行高质量代码生成",
+        "basis": "",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
+    {
+      "id": "codex-rust-v0.176.1",
+      "product": "codex",
+      "version": "0.176.1",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T04:46:14Z",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
+      "highlights": [],
+      "firstSeenAt": "2026-12-11T20:49:23.287Z",
+      "digest": "b389b78f384e55a154d971638f0889bf33cdfabc9cf674d317253376d8790e68",
+      "guide": {
+        "kind": "ai",
+        "title": "Codex CLI 新增功能与变更说明",
+        "summary": "Codex CLI 现在支持通过命令行界面直接与模型交互，用户可以使用 `codex` 命令来调用模型进行代码生成和推理任务。该功能需要手动启用，适用于所有使用 Codex CLI 的用户。",
+        "audience": "Codex CLI 用户",
+        "action": "使用 `codex` 命令调用模型进行代码生成和推理任务",
+        "basis": "",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "codex-rust-v0.177.0",
       "product": "codex",
@@ -196,6 +269,34 @@
         "audience": "Claude Code 用户",
         "action": "在 Bedrock、Vertex 和 Foundry 平台的 /model 菜单中添加 Haiku 5.5 模型",
         "basis": "Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
+    {
+      "id": "ollama-v0.40.22",
+      "product": "ollama",
+      "version": "0.40.22",
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-05T16:41:42Z",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+      "highlights": [
+        "Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt.",
+        "Inkling 2 Mini performance improvements on MLX",
+        "Improved concurrency performance for drafting models on MLX",
+        "MLX models now honor stop sequences, ending generation at the first match with"
+      ],
+      "firstSeenAt": "2026-12-11T20:49:23.287Z",
+      "digest": "e98e214dd66c66e16a3c22a3275640ea3073901045a5fd53f106ff811a12ca56",
+      "guide": {
+        "kind": "ai",
+        "title": "MLX 运行时支持将不活跃对话页转存到磁盘",
+        "summary": "Ollama 的 MLX 运行时现在会将不活跃的对话页面转存到磁盘，并在返回时恢复。当返回一个长时间对话时，即使模型已卸载、使用了另一个模型或 Ollama 重启，也会从上次保存的检查点恢复，而不是重新处理提示。",
+        "audience": "Ollama 用户",
+        "action": "启用 MLX 运行时的页面转存功能以实现对话恢复",
+        "basis": "Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt.",
         "format": 5
       },
       "attempts": 0,
