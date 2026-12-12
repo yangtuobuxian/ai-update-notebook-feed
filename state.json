@@ -1,45 +1,71 @@
 {
-  "capturedAt": "2026-12-11T20:49:23.287Z",
-  "checkedAt": "2026-12-11T20:49:23.287Z",
+  "capturedAt": "2026-12-12T11:02:22.291Z",
+  "checkedAt": "2026-12-12T11:02:22.291Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-11T20:49:23.287Z"
+      "checkedAt": "2026-12-12T11:02:22.291Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-11T20:49:23.287Z"
+      "checkedAt": "2026-12-12T11:02:22.291Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-11T20:49:23.287Z"
+      "checkedAt": "2026-12-12T11:02:22.291Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-11T20:49:23.287Z"
+      "checkedAt": "2026-12-12T11:02:22.291Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-11T20:49:23.287Z"
+      "checkedAt": "2026-12-12T11:02:22.291Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-11T20:49:23.287Z"
+      "checkedAt": "2026-12-12T11:02:22.291Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-11T20:49:23.287Z"
+      "checkedAt": "2026-12-12T11:02:22.291Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-11T20:49:23.287Z"
+      "checkedAt": "2026-12-12T11:02:22.291Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-11T20:49:23.287Z"
+      "checkedAt": "2026-12-12T11:02:22.291Z"
     }
   },
   "entries": [
+    {
+      "id": "codex-rust-v0.177.3",
+      "product": "codex",
+      "version": "0.177.3",
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-11T23:26:08Z",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "highlights": [
+        "GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI.",
+        "Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI."
+      ],
+      "firstSeenAt": "2026-12-12T11:02:22.291Z",
+      "digest": "b23855b9aad344dae46bc57d4a656d49f75de55e26b48395ee6d5d1a24845a9f",
+      "guide": {
+        "kind": "ai",
+        "title": "Codex CLI 默认模型更新为 GPT-6.3 Astra",
+        "summary": "GPT-6.3 Astra 现已成为捆绑目录中的默认模型，并可在 Amazon Bedrock 和 Google Vertex AI 上使用。",
+        "audience": "Codex CLI 用户",
+        "action": "将默认模型更改为 GPT-6.3 Astra，适用于 Amazon Bedrock 和 Google Vertex AI 平台。",
+        "basis": "GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI.",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "claude-v2.1.346",
       "product": "claude",
