@@ -1,45 +1,68 @@
 {
-  "capturedAt": "2026-12-12T11:02:22.291Z",
-  "checkedAt": "2026-12-12T11:02:22.291Z",
+  "capturedAt": "2026-12-13T02:51:30.624Z",
+  "checkedAt": "2026-12-13T02:51:30.624Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-12T11:02:22.291Z"
+      "checkedAt": "2026-12-13T02:51:30.624Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-12T11:02:22.291Z"
+      "checkedAt": "2026-12-13T02:51:30.624Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-12T11:02:22.291Z"
+      "checkedAt": "2026-12-13T02:51:30.624Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-12T11:02:22.291Z"
+      "checkedAt": "2026-12-13T02:51:30.624Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-12T11:02:22.291Z"
+      "checkedAt": "2026-12-13T02:51:30.624Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-12T11:02:22.291Z"
+      "checkedAt": "2026-12-13T02:51:30.624Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-12T11:02:22.291Z"
+      "checkedAt": "2026-12-13T02:51:30.624Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-12T11:02:22.291Z"
+      "checkedAt": "2026-12-13T02:51:30.624Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-12T11:02:22.291Z"
+      "checkedAt": "2026-12-13T02:51:30.624Z"
     }
   },
   "entries": [
+    {
+      "id": "codex-rust-v0.177.4",
+      "product": "codex",
+      "version": "0.177.4",
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-12T21:59:07Z",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+      "highlights": [],
+      "firstSeenAt": "2026-12-13T02:51:30.624Z",
+      "digest": "b389b78f384e55a154d971638f0889bf33cdfabc9cf674d317253376d8790e68",
+      "guide": {
+        "kind": "ai",
+        "title": "Codex CLI 新增模型支持与功能增强",
+        "summary": "Codex CLI 现在支持使用 Codex 3 模型进行代码生成，适用于需要高质量代码输出的场景。该功能要求用户已安装最新版本的 Codex CLI，并且在使用时需手动启用模型支持。",
+        "audience": "Codex CLI 用户",
+        "action": "启用 Codex 3 模型支持以进行高质量代码生成",
+        "basis": "",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "codex-rust-v0.177.3",
       "product": "codex",
