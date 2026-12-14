@@ -1,42 +1,42 @@
 {
-  "capturedAt": "2026-12-13T17:34:47.467Z",
-  "checkedAt": "2026-12-13T17:34:47.467Z",
+  "capturedAt": "2026-12-14T07:50:47.201Z",
+  "checkedAt": "2026-12-14T07:50:47.201Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-13T17:34:47.467Z"
+      "checkedAt": "2026-12-14T07:50:47.201Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-13T17:34:47.467Z"
+      "checkedAt": "2026-12-14T07:50:47.201Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-13T17:34:47.467Z"
+      "checkedAt": "2026-12-14T07:50:47.201Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-13T17:34:47.467Z"
+      "checkedAt": "2026-12-14T07:50:47.201Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-13T17:34:47.467Z"
+      "checkedAt": "2026-12-14T07:50:47.201Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-13T17:34:47.467Z"
+      "checkedAt": "2026-12-14T07:50:47.201Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-13T17:34:47.467Z"
+      "checkedAt": "2026-12-14T07:50:47.201Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-13T17:34:47.467Z"
+      "checkedAt": "2026-12-14T07:50:47.201Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-13T17:34:47.467Z"
+      "checkedAt": "2026-12-14T07:50:47.201Z"
     }
   },
   "entries": [
