@@ -1,45 +1,97 @@
 {
-  "capturedAt": "2026-12-14T07:50:47.201Z",
-  "checkedAt": "2026-12-14T07:50:47.201Z",
+  "capturedAt": "2026-12-15T05:02:42.836Z",
+  "checkedAt": "2026-12-15T05:02:42.836Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-14T07:50:47.201Z"
+      "checkedAt": "2026-12-15T05:02:42.836Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-14T07:50:47.201Z"
+      "checkedAt": "2026-12-15T05:02:42.836Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-14T07:50:47.201Z"
+      "checkedAt": "2026-12-15T05:02:42.836Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-14T07:50:47.201Z"
+      "checkedAt": "2026-12-15T05:02:42.836Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-14T07:50:47.201Z"
+      "checkedAt": "2026-12-15T05:02:42.836Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-14T07:50:47.201Z"
+      "checkedAt": "2026-12-15T05:02:42.836Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-14T07:50:47.201Z"
+      "checkedAt": "2026-12-15T05:02:42.836Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-14T07:50:47.201Z"
+      "checkedAt": "2026-12-15T05:02:42.836Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-14T07:50:47.201Z"
+      "checkedAt": "2026-12-15T05:02:42.836Z"
     }
   },
   "entries": [
+    {
+      "id": "claude-v2.1.347",
+      "product": "claude",
+      "version": "2.1.347",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-14T19:55:28Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "highlights": [
+        "Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps",
+        "Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x o to allow it once",
+        "Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out)"
+      ],
+      "firstSeenAt": "2026-12-15T05:02:42.836Z",
+      "digest": "7f27ca5f71206ae93834b48f3088533b9bc9bf17c912a4c9e7e9245a479b0bf2",
+      "guide": {
+        "kind": "ai",
+        "title": "新增代码审查功能测试",
+        "summary": "已添加 /eval-builder（仅限付费Claude计划的beta版本）功能，用于测试 /code-review 命令在您之前的拉取请求上，查看REVIEW.md变更是否有所帮助。",
+        "audience": "Claude Code用户",
+        "action": "使用 /eval-builder 测试 /code-review 命令在过去的拉取请求上的效果",
+        "basis": "Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
+    {
+      "id": "deepseek-2026-12-14",
+      "product": "deepseek",
+      "version": "",
+      "date": "2026-12-14",
+      "publishedAt": null,
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/#%E6%97%B6%E9%97%B4-2026-12-14",
+      "highlights": [
+        "DeepSeek-V4.1-Flash-1214 更新"
+      ],
+      "firstSeenAt": "2026-12-15T05:02:42.836Z",
+      "digest": "a0d89cadd6723cc9ae33a194c1403829b523c0e542e4ddc4127613d0d52423ec",
+      "guide": {
+        "kind": "ai",
+        "title": "DeepSeek API 模型升级为 DeepSeek-V4.1-Flash-1214",
+        "summary": "DeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214。官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。",
+        "audience": "DeepSeek API 用户",
+        "action": "使用 deepseek-flash 调用 API 即可访问最新版本模型。",
+        "basis": "DeepSeek-V4.1-Flash-1214 更新。DeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "codex-rust-v0.177.4",
       "product": "codex",
