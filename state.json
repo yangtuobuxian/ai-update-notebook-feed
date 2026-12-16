@@ -1,45 +1,97 @@
 {
-  "capturedAt": "2026-12-16T12:21:49.116Z",
-  "checkedAt": "2026-12-16T12:21:49.116Z",
+  "capturedAt": "2026-12-16T21:42:14.761Z",
+  "checkedAt": "2026-12-16T21:42:14.761Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-16T12:21:49.116Z"
+      "checkedAt": "2026-12-16T21:42:14.761Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-16T12:21:49.116Z"
+      "checkedAt": "2026-12-16T21:42:14.761Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-16T12:21:49.116Z"
+      "checkedAt": "2026-12-16T21:42:14.761Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-16T12:21:49.116Z"
+      "checkedAt": "2026-12-16T21:42:14.761Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-16T12:21:49.116Z"
+      "checkedAt": "2026-12-16T21:42:14.761Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-16T12:21:49.116Z"
+      "checkedAt": "2026-12-16T21:42:14.761Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-16T12:21:49.116Z"
+      "checkedAt": "2026-12-16T21:42:14.761Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-16T12:21:49.116Z"
+      "checkedAt": "2026-12-16T21:42:14.761Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-16T12:21:49.116Z"
+      "checkedAt": "2026-12-16T21:42:14.761Z"
     }
   },
   "entries": [
+    {
+      "id": "claude-v2.1.350",
+      "product": "claude",
+      "version": "2.1.350",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-16T19:45:09Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+      "highlights": [
+        "Bug fixes and reliability improvements"
+      ],
+      "firstSeenAt": "2026-12-16T21:42:14.761Z",
+      "digest": "93b46a52d777174cfc6bab1a70b65469b948220cacbf199224769d485cbbba32",
+      "guide": {
+        "kind": "ai",
+        "title": "Claude Code 修复漏洞并提升稳定性",
+        "summary": "Claude Code 修复了已知的漏洞并提高了系统的可靠性。该更新适用于所有使用 Claude Code 的用户，无需手动启用。",
+        "audience": "Claude Code 用户",
+        "action": "更新 Claude Code 以修复漏洞并提高可靠性",
+        "basis": "Bug fixes and reliability improvements",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
+    {
+      "id": "claude-v2.1.349",
+      "product": "claude",
+      "version": "2.1.349",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-16T18:15:07Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "highlights": [
+        "Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues",
+        "Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in /plugin",
+        "Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call"
+      ],
+      "firstSeenAt": "2026-12-16T21:42:14.761Z",
+      "digest": "c536d18865042817259975ef94edfae8c997ee7f89eead6326980c461ea4761f",
+      "guide": {
+        "kind": "ai",
+        "title": "新增MCP服务器事件订阅功能（需手动启用）",
+        "summary": "在Claude Code中新增了订阅MCP服务器事件的功能（在Pro、Max和Ultra版本中为Beta版）。请参阅https://code.claude.com/docs/en/mcp，并通过https://github.com/anthropics/claude-code/issues提交反馈。",
+        "audience": "Claude Code用户",
+        "action": "在Claude Code中启用MCP服务器事件订阅功能",
+        "basis": "Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "codex-rust-v0.178.0",
       "product": "codex",
