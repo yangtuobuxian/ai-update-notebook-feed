@@ -1,45 +1,99 @@
 {
-  "capturedAt": "2026-12-15T05:02:42.836Z",
-  "checkedAt": "2026-12-15T05:02:42.836Z",
+  "capturedAt": "2026-12-16T01:08:11.998Z",
+  "checkedAt": "2026-12-16T01:08:11.998Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-15T05:02:42.836Z"
+      "checkedAt": "2026-12-16T01:08:11.998Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-15T05:02:42.836Z"
+      "checkedAt": "2026-12-16T01:08:11.998Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-15T05:02:42.836Z"
+      "checkedAt": "2026-12-16T01:08:11.998Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-15T05:02:42.836Z"
+      "checkedAt": "2026-12-16T01:08:11.998Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-15T05:02:42.836Z"
+      "checkedAt": "2026-12-16T01:08:11.998Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-15T05:02:42.836Z"
+      "checkedAt": "2026-12-16T01:08:11.998Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-15T05:02:42.836Z"
+      "checkedAt": "2026-12-16T01:08:11.998Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-15T05:02:42.836Z"
+      "checkedAt": "2026-12-16T01:08:11.998Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-15T05:02:42.836Z"
+      "checkedAt": "2026-12-16T01:08:11.998Z"
     }
   },
   "entries": [
+    {
+      "id": "codex-rust-v0.178.0",
+      "product": "codex",
+      "version": "0.178.0",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-15T22:13:51Z",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+      "highlights": [
+        "New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose Try in this thread to switch without changing your saved default.",
+        "In supported chats, run /goal on its own, then send your task. Use /persistent to toggle Persistent mode and Tab to steer the current turn, even while it sleeps.",
+        "Windows users can now open Cloud chats through the experimental /agents integration. In Cloud chats, type $ to choose uploaded skills, built-in ChatGPT skills, or skills from installed plugins."
+      ],
+      "firstSeenAt": "2026-12-16T01:08:11.998Z",
+      "digest": "4b93ee327609ac04ea5a57c688fde5bcf2f9ebc03db2464860fd6ba04f831338",
+      "guide": {
+        "kind": "ai",
+        "title": "默认模型调整为GPT-6.3 Astra",
+        "summary": "新聊天默认使用GPT-6.3 Astra，适用于已配置但未指定模型的消费者和企业账户。选择“在此线程中尝试”可切换模型而不更改默认设置。",
+        "audience": "Codex CLI 用户",
+        "action": "选择“在此线程中尝试”以切换到GPT-6.3 Astra模型而不更改默认设置。",
+        "basis": "New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose Try in this thread to switch without changing your saved default.",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
+    {
+      "id": "claude-v2.1.348",
+      "product": "claude",
+      "version": "2.1.348",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-15T20:07:02Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "highlights": [
+        "Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image",
+        "Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+] opens the link under it",
+        "Added CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP: with it set, claude -p restores a damaged ~/.claude.json from its newest good backup instead of exiting"
+      ],
+      "firstSeenAt": "2026-12-16T01:08:11.998Z",
+      "digest": "e72dbe5af97ded208a5a21b10afb0a9f02091da4414192f89d011a6defbd46ac",
+      "guide": {
+        "kind": "ai",
+        "title": "用户提示提交钩子支持附件上传",
+        "summary": "向UserPromptSubmit钩子的输入添加附件：与提示一起发送的图片和文档，每个图片都有文件路径。",
+        "audience": "Claude Code 用户",
+        "action": "在UserPromptSubmit钩子中添加图片和文档附件，每个图片附带文件路径",
+        "basis": "Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "claude-v2.1.347",
       "product": "claude",
