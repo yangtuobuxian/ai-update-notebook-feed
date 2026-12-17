@@ -1,42 +1,42 @@
 {
-  "capturedAt": "2026-12-17T02:22:48.746Z",
-  "checkedAt": "2026-12-17T02:22:48.746Z",
+  "capturedAt": "2026-12-17T09:44:57.903Z",
+  "checkedAt": "2026-12-17T09:44:57.903Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-17T02:22:48.746Z"
+      "checkedAt": "2026-12-17T09:44:57.903Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-17T02:22:48.746Z"
+      "checkedAt": "2026-12-17T09:44:57.903Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-17T02:22:48.746Z"
+      "checkedAt": "2026-12-17T09:44:57.903Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-17T02:22:48.746Z"
+      "checkedAt": "2026-12-17T09:44:57.903Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-17T02:22:48.746Z"
+      "checkedAt": "2026-12-17T09:44:57.903Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-17T02:22:48.746Z"
+      "checkedAt": "2026-12-17T09:44:57.903Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-17T02:22:48.746Z"
+      "checkedAt": "2026-12-17T09:44:57.903Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-17T02:22:48.746Z"
+      "checkedAt": "2026-12-17T09:44:57.903Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-17T02:22:48.746Z"
+      "checkedAt": "2026-12-17T09:44:57.903Z"
     }
   },
   "entries": [
@@ -185,7 +185,7 @@
         "Better tool calling with Nemotron Bolt models by @pdevine in #20464"
       ],
       "firstSeenAt": "2026-12-17T02:22:48.746Z",
-      "digest": "2ad5e2ceedb507f75e07d9cc8dfc11e77681f324f1dbffbe8a9df5345f7a18ed",
+      "digest": "32a33c799f828cd3e78418ddc04a31ca82217e22cb40dc4a827450cf11309d12",
       "guide": {
         "kind": "ai",
         "title": "NVIDIA nemotron-3.5-decision 模型支持本地运行",
