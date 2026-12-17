@@ -1,45 +1,70 @@
 {
-  "capturedAt": "2026-12-16T21:42:14.761Z",
-  "checkedAt": "2026-12-16T21:42:14.761Z",
+  "capturedAt": "2026-12-17T02:22:48.746Z",
+  "checkedAt": "2026-12-17T02:22:48.746Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-16T21:42:14.761Z"
+      "checkedAt": "2026-12-17T02:22:48.746Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-16T21:42:14.761Z"
+      "checkedAt": "2026-12-17T02:22:48.746Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-16T21:42:14.761Z"
+      "checkedAt": "2026-12-17T02:22:48.746Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-16T21:42:14.761Z"
+      "checkedAt": "2026-12-17T02:22:48.746Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-16T21:42:14.761Z"
+      "checkedAt": "2026-12-17T02:22:48.746Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-16T21:42:14.761Z"
+      "checkedAt": "2026-12-17T02:22:48.746Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-16T21:42:14.761Z"
+      "checkedAt": "2026-12-17T02:22:48.746Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-16T21:42:14.761Z"
+      "checkedAt": "2026-12-17T02:22:48.746Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-16T21:42:14.761Z"
+      "checkedAt": "2026-12-17T02:22:48.746Z"
     }
   },
   "entries": [
+    {
+      "id": "claude-v2.1.351",
+      "product": "claude",
+      "version": "2.1.351",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-16T23:15:14Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+      "highlights": [
+        "Bug fixes and reliability improvements"
+      ],
+      "firstSeenAt": "2026-12-17T02:22:48.746Z",
+      "digest": "93b46a52d777174cfc6bab1a70b65469b948220cacbf199224769d485cbbba32",
+      "guide": {
+        "kind": "ai",
+        "title": "Claude Code 修复漏洞并提升稳定性",
+        "summary": "Claude Code 修复了已知的漏洞并提高了系统的可靠性。该更新适用于所有使用 Claude Code 的用户，无需手动启用。",
+        "audience": "Claude Code 用户",
+        "action": "更新 Claude Code 以修复漏洞并提高可靠性",
+        "basis": "Bug fixes and reliability improvements",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "claude-v2.1.350",
       "product": "claude",
@@ -140,6 +165,34 @@
         "audience": "Claude Code 用户",
         "action": "在UserPromptSubmit钩子中添加图片和文档附件，每个图片附带文件路径",
         "basis": "Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
+    {
+      "id": "ollama-v0.40.23",
+      "product": "ollama",
+      "version": "0.40.23",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-14T20:48:44Z",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+      "highlights": [
+        "NVIDIA's nemotron-3.5-decision is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download.",
+        "Faster Qwen4, Qwen3.8 Flash Next, Qwen 3.6 and Qwen 3.5 on Apple silicon by @dhiltgen in #20340, #20342 and #20343",
+        "GGUF models now report an error when a reply is cut off, instead of showing it as complete by @milennalim in #20107",
+        "Better tool calling with Nemotron Bolt models by @pdevine in #20464"
+      ],
+      "firstSeenAt": "2026-12-17T02:22:48.746Z",
+      "digest": "2ad5e2ceedb507f75e07d9cc8dfc11e77681f324f1dbffbe8a9df5345f7a18ed",
+      "guide": {
+        "kind": "ai",
+        "title": "NVIDIA nemotron-3.5-decision 模型支持本地运行",
+        "summary": "NVIDIA 的 nemotron-3.5-decision 模型现在可以在 Ollama 中本地运行。这是 NVIDIA 首个开源决策模型。它接受文本输入，返回问题的选项、是/否概率和评分。模型大小为 7.2 GB。",
+        "audience": "Ollama 用户",
+        "action": "在 Ollama 中下载并运行 NVIDIA nemotron-3.5-decision 模型",
+        "basis": "NVIDIA's nemotron-3.5-decision is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download.",
         "format": 5
       },
       "attempts": 0,
