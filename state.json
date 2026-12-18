@@ -1,42 +1,42 @@
 {
-  "capturedAt": "2026-12-18T06:32:47.744Z",
-  "checkedAt": "2026-12-18T06:32:47.744Z",
+  "capturedAt": "2026-12-18T13:49:54.997Z",
+  "checkedAt": "2026-12-18T13:49:54.997Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-18T06:32:47.744Z"
+      "checkedAt": "2026-12-18T13:49:54.997Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-18T06:32:47.744Z"
+      "checkedAt": "2026-12-18T13:49:54.997Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-18T06:32:47.744Z"
+      "checkedAt": "2026-12-18T13:49:54.997Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-18T06:32:47.744Z"
+      "checkedAt": "2026-12-18T13:49:54.997Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-18T06:32:47.744Z"
+      "checkedAt": "2026-12-18T13:49:54.997Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-18T06:32:47.744Z"
+      "checkedAt": "2026-12-18T13:49:54.997Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-18T06:32:47.744Z"
+      "checkedAt": "2026-12-18T13:49:54.997Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-18T06:32:47.744Z"
+      "checkedAt": "2026-12-18T13:49:54.997Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-18T06:32:47.744Z"
+      "checkedAt": "2026-12-18T13:49:54.997Z"
     }
   },
   "entries": [
@@ -61,6 +61,34 @@
         "audience": "Codex CLI 用户",
         "action": "按 Ctrl+X 然后 o 来隐藏两侧边栏并专注于对话。",
         "basis": "Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft.",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
+    {
+      "id": "ollama-v0.40.24",
+      "product": "ollama",
+      "version": "0.40.24",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T22:05:01Z",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+      "highlights": [
+        "Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots.",
+        "Clef 2 now runs on Windows and Linux by @dhiltgen in #20602",
+        "ollama launch pi now sets up Pi through the Ollama plugin by @hoyyeva in #19798",
+        "More reliable tool calling through the OpenAI-compatible API by @Sampsonyu in #20564 and @milennalim in #20587"
+      ],
+      "firstSeenAt": "2026-12-18T13:49:54.997Z",
+      "digest": "0da5c0790c58a44bdeee0350da426eaa5c07bf6147b864bdc29e44aa7d6c4161",
+      "guide": {
+        "kind": "ai",
+        "title": "Ollama 支持本地运行 Ai2 的 molmoweb2 模型",
+        "summary": "Ai2 的 molmoweb2 现已支持在 Ollama 中本地运行。它是一系列开源浏览器代理，包含 2B、4B、9B 和 27B 不同尺寸，能够通过阅读截图完成网站上的任务。",
+        "audience": "Ollama 用户",
+        "action": "在 Ollama 中启用 Ai2 的 molmoweb2 模型以支持本地运行",
+        "basis": "Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots.",
         "format": 5
       },
       "attempts": 0,
