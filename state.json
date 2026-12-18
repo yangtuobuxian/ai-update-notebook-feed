@@ -1,45 +1,72 @@
 {
-  "capturedAt": "2026-12-18T18:52:32.741Z",
-  "checkedAt": "2026-12-18T18:52:32.741Z",
+  "capturedAt": "2026-12-18T22:45:21.104Z",
+  "checkedAt": "2026-12-18T22:45:21.104Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-18T18:52:32.741Z"
+      "checkedAt": "2026-12-18T22:45:21.104Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-18T18:52:32.741Z"
+      "checkedAt": "2026-12-18T22:45:21.104Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-18T18:52:32.741Z"
+      "checkedAt": "2026-12-18T22:45:21.104Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-18T18:52:32.741Z"
+      "checkedAt": "2026-12-18T22:45:21.104Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-18T18:52:32.741Z"
+      "checkedAt": "2026-12-18T22:45:21.104Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-18T18:52:32.741Z"
+      "checkedAt": "2026-12-18T22:45:21.104Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-18T18:52:32.741Z"
+      "checkedAt": "2026-12-18T22:45:21.104Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-18T18:52:32.741Z"
+      "checkedAt": "2026-12-18T22:45:21.104Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-18T18:52:32.741Z"
+      "checkedAt": "2026-12-18T22:45:21.104Z"
     }
   },
   "entries": [
+    {
+      "id": "claude-v2.1.353",
+      "product": "claude",
+      "version": "2.1.353",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-18T20:34:55Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "highlights": [
+        "Skills from MCP servers are now generally available",
+        "Added earlier_results to claude -p --output-format json: the answers of earlier turns, when background work starts another turn",
+        "Added ctrl+x d to deny a blocked site or command and go on to the next prompt"
+      ],
+      "firstSeenAt": "2026-12-18T22:45:21.104Z",
+      "digest": "b84bd526f273363ebc61bfc6cdf2c0c472dcd7cf4893a9a4bfafccf60227c8d2",
+      "guide": {
+        "kind": "ai",
+        "title": "MCP 服务器技能现在普遍可用",
+        "summary": "MCP 服务器的技能现在通常可以使用。",
+        "audience": "Claude Code 用户",
+        "action": "启用 MCP 服务器技能以使用其功能",
+        "basis": "Skills from MCP servers are now generally available",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "codex-rust-v0.179.0",
       "product": "codex",
