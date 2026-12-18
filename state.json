@@ -1,45 +1,72 @@
 {
-  "capturedAt": "2026-12-17T21:11:16.668Z",
-  "checkedAt": "2026-12-17T21:11:16.668Z",
+  "capturedAt": "2026-12-18T00:31:53.813Z",
+  "checkedAt": "2026-12-18T00:31:53.813Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-17T21:11:16.668Z"
+      "checkedAt": "2026-12-18T00:31:53.813Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-17T21:11:16.668Z"
+      "checkedAt": "2026-12-18T00:31:53.813Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-17T21:11:16.668Z"
+      "checkedAt": "2026-12-18T00:31:53.813Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-17T21:11:16.668Z"
+      "checkedAt": "2026-12-18T00:31:53.813Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-17T21:11:16.668Z"
+      "checkedAt": "2026-12-18T00:31:53.813Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-17T21:11:16.668Z"
+      "checkedAt": "2026-12-18T00:31:53.813Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-17T21:11:16.668Z"
+      "checkedAt": "2026-12-18T00:31:53.813Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-17T21:11:16.668Z"
+      "checkedAt": "2026-12-18T00:31:53.813Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-17T21:11:16.668Z"
+      "checkedAt": "2026-12-18T00:31:53.813Z"
     }
   },
   "entries": [
+    {
+      "id": "codex-rust-v0.179.0",
+      "product": "codex",
+      "version": "0.179.0",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T22:51:58Z",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "highlights": [
+        "Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft.",
+        "Use Vim-style motions to copy transcript text and press Enter to open links in select mode.",
+        "Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable."
+      ],
+      "firstSeenAt": "2026-12-18T00:31:53.813Z",
+      "digest": "8b9e504e6377db8a6f76b725f25317b0145e288d4925636fdc4b17641f2c979b",
+      "guide": {
+        "kind": "ai",
+        "title": "Codex CLI 隐藏侧边栏功能更新",
+        "summary": "按下 Ctrl+X 然后 o 来隐藏两侧边栏，以便专注于对话，同时不丢失草稿内容。",
+        "audience": "Codex CLI 用户",
+        "action": "按 Ctrl+X 然后 o 来隐藏两侧边栏并专注于对话。",
+        "basis": "Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft.",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "claude-v2.1.352",
       "product": "claude",
