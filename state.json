@@ -1,45 +1,72 @@
 {
-  "capturedAt": "2026-12-19T18:23:29.204Z",
-  "checkedAt": "2026-12-19T18:23:29.204Z",
+  "capturedAt": "2026-12-19T22:05:46.813Z",
+  "checkedAt": "2026-12-19T22:05:46.813Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-19T18:23:29.204Z"
+      "checkedAt": "2026-12-19T22:05:46.813Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-19T18:23:29.204Z"
+      "checkedAt": "2026-12-19T22:05:46.813Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-19T18:23:29.204Z"
+      "checkedAt": "2026-12-19T22:05:46.813Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-19T18:23:29.204Z"
+      "checkedAt": "2026-12-19T22:05:46.813Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-19T18:23:29.204Z"
+      "checkedAt": "2026-12-19T22:05:46.813Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-19T18:23:29.204Z"
+      "checkedAt": "2026-12-19T22:05:46.813Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-19T18:23:29.204Z"
+      "checkedAt": "2026-12-19T22:05:46.813Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-19T18:23:29.204Z"
+      "checkedAt": "2026-12-19T22:05:46.813Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-19T18:23:29.204Z"
+      "checkedAt": "2026-12-19T22:05:46.813Z"
     }
   },
   "entries": [
+    {
+      "id": "ollama-v0.40.25",
+      "product": "ollama",
+      "version": "0.40.25",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T09:09:59Z",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+      "highlights": [
+        "mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590",
+        "mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in https://github.com/ollama/ollama/pull/20649",
+        "cmd: skip opening a browser for signin on headless Linux by @BruceMacD in https://github.com/ollama/ollama/pull/20662"
+      ],
+      "firstSeenAt": "2026-12-19T22:05:46.813Z",
+      "digest": "2a6ad8403588e7a67e2b9667d73e0f70503250047d658e95c82437e07a32af9a",
+      "guide": {
+        "kind": "ai",
+        "title": "Ollama 新增验证流程",
+        "summary": "在 https://github.com/ollama/ollama/pull/20590 中，@jaingaurav 提议在验证流程中添加一个单独的验证步骤，该步骤将在下一块区块后进行。",
+        "audience": "Ollama 用户",
+        "action": "在 Ollama 验证流程中添加一个单独的验证步骤，该步骤将在下一块区块后进行。",
+        "basis": "mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "claude-v2.1.353",
       "product": "claude",
