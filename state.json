@@ -1,45 +1,70 @@
 {
-  "capturedAt": "2026-12-23T02:16:55.611Z",
-  "checkedAt": "2026-12-23T02:16:55.611Z",
+  "capturedAt": "2026-12-23T08:51:40.946Z",
+  "checkedAt": "2026-12-23T08:51:40.946Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-23T02:16:55.611Z"
+      "checkedAt": "2026-12-23T08:51:40.946Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-23T02:16:55.611Z"
+      "checkedAt": "2026-12-23T08:51:40.946Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-23T02:16:55.611Z"
+      "checkedAt": "2026-12-23T08:51:40.946Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-23T02:16:55.611Z"
+      "checkedAt": "2026-12-23T08:51:40.946Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-23T02:16:55.611Z"
+      "checkedAt": "2026-12-23T08:51:40.946Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-23T02:16:55.611Z"
+      "checkedAt": "2026-12-23T08:51:40.946Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-23T02:16:55.611Z"
+      "checkedAt": "2026-12-23T08:51:40.946Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-23T02:16:55.611Z"
+      "checkedAt": "2026-12-23T08:51:40.946Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-23T02:16:55.611Z"
+      "checkedAt": "2026-12-23T08:51:40.946Z"
     }
   },
   "entries": [
+    {
+      "id": "claude-v2.1.357",
+      "product": "claude",
+      "version": "2.1.357",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T03:05:04Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "highlights": [
+        "Bug fixes and reliability improvements"
+      ],
+      "firstSeenAt": "2026-12-23T08:51:40.946Z",
+      "digest": "93b46a52d777174cfc6bab1a70b65469b948220cacbf199224769d485cbbba32",
+      "guide": {
+        "kind": "ai",
+        "title": "Claude Code 修复漏洞并提升稳定性",
+        "summary": "Claude Code 修复了已知的漏洞并提高了系统的可靠性。该更新适用于所有使用 Claude Code 的用户，无需手动启用。",
+        "audience": "Claude Code 用户",
+        "action": "更新 Claude Code 以修复漏洞并提高可靠性",
+        "basis": "Bug fixes and reliability improvements",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "codex-rust-v0.180.0",
       "product": "codex",
