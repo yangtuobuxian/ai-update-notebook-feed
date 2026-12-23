@@ -1,45 +1,72 @@
 {
-  "capturedAt": "2026-12-22T21:26:22.884Z",
-  "checkedAt": "2026-12-22T21:26:22.884Z",
+  "capturedAt": "2026-12-23T02:16:55.611Z",
+  "checkedAt": "2026-12-23T02:16:55.611Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-22T21:26:22.884Z"
+      "checkedAt": "2026-12-23T02:16:55.611Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-22T21:26:22.884Z"
+      "checkedAt": "2026-12-23T02:16:55.611Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-22T21:26:22.884Z"
+      "checkedAt": "2026-12-23T02:16:55.611Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-22T21:26:22.884Z"
+      "checkedAt": "2026-12-23T02:16:55.611Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-22T21:26:22.884Z"
+      "checkedAt": "2026-12-23T02:16:55.611Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-22T21:26:22.884Z"
+      "checkedAt": "2026-12-23T02:16:55.611Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-22T21:26:22.884Z"
+      "checkedAt": "2026-12-23T02:16:55.611Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-22T21:26:22.884Z"
+      "checkedAt": "2026-12-23T02:16:55.611Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-22T21:26:22.884Z"
+      "checkedAt": "2026-12-23T02:16:55.611Z"
     }
   },
   "entries": [
+    {
+      "id": "codex-rust-v0.180.0",
+      "product": "codex",
+      "version": "0.180.0",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T01:47:07Z",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "highlights": [
+        "Set reasoning effort with --effort in codex exec and codex review. Local runs also support --verbosity and --reasoning-summary.",
+        "Control service tier, approval reviewer, web search, and memory reads directly from local codex exec commands.",
+        "Eligible workspace-write sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies."
+      ],
+      "firstSeenAt": "2026-12-23T02:16:55.611Z",
+      "digest": "8f3c000b1bcf8ff57056fc386386e485499ad00653aceeb9b15ab32305915a6c",
+      "guide": {
+        "kind": "ai",
+        "title": "Codex CLI 增加推理努力设置选项",
+        "summary": "通过 --effort 参数在 codex exec 和 codex review 命令中设置推理努力程度。本地运行也支持 --verbosity 和 --reasoning-summary 参数。",
+        "audience": "Codex CLI 用户",
+        "action": "在 codex exec 或 codex review 命令中使用 --effort 参数设置推理努力程度",
+        "basis": "Set reasoning effort with --effort in codex exec and codex review. Local runs also support --verbosity and --reasoning-summary.",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "claude-v2.1.356",
       "product": "claude",
