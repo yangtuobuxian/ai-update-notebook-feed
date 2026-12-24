@@ -1,45 +1,70 @@
 {
-  "capturedAt": "2026-12-24T02:35:28.852Z",
-  "checkedAt": "2026-12-24T02:35:28.852Z",
+  "capturedAt": "2026-12-24T10:16:40.922Z",
+  "checkedAt": "2026-12-24T10:16:40.922Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-24T02:35:28.852Z"
+      "checkedAt": "2026-12-24T10:16:40.922Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-24T02:35:28.852Z"
+      "checkedAt": "2026-12-24T10:16:40.922Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-24T02:35:28.852Z"
+      "checkedAt": "2026-12-24T10:16:40.922Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-24T02:35:28.852Z"
+      "checkedAt": "2026-12-24T10:16:40.922Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-24T02:35:28.852Z"
+      "checkedAt": "2026-12-24T10:16:40.922Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-24T02:35:28.852Z"
+      "checkedAt": "2026-12-24T10:16:40.922Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-24T02:35:28.852Z"
+      "checkedAt": "2026-12-24T10:16:40.922Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-24T02:35:28.852Z"
+      "checkedAt": "2026-12-24T10:16:40.922Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-24T02:35:28.852Z"
+      "checkedAt": "2026-12-24T10:16:40.922Z"
     }
   },
   "entries": [
+    {
+      "id": "claude-v2.1.358",
+      "product": "claude",
+      "version": "2.1.358",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T03:55:01Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "highlights": [
+        "Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf , instead of asking or refusing"
+      ],
+      "firstSeenAt": "2026-12-24T10:16:40.922Z",
+      "digest": "c1007ac00a5715d6279dd79b5f2766db94381700e49a1ba204d0ac5b2db5d65d",
+      "guide": {
+        "kind": "ai",
+        "title": "Claude Code 改进自动模式，支持 Git Bash 中未明确写出目标的 rm 命令",
+        "summary": "Windows: 改进的自动模式可检查 Git Bash 中未明确写出目标的 rm 命令，例如 cd out && rm -rf，而不是询问或拒绝。",
+        "audience": "Claude Code 用户",
+        "action": "在 Windows 系统中，Claude Code 的自动模式已改进，可处理 Git Bash 中未明确写出目标的 rm 命令，如 cd out && rm -rf。",
+        "basis": "Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf , instead of asking or refusing",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "claude-v2.1.357",
       "product": "claude",
