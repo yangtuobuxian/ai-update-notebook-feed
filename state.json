@@ -1,45 +1,70 @@
 {
-  "capturedAt": "2026-12-25T10:26:03.265Z",
-  "checkedAt": "2026-12-25T10:26:03.265Z",
+  "capturedAt": "2026-12-25T17:43:08.819Z",
+  "checkedAt": "2026-12-25T17:43:08.819Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-25T10:26:03.265Z"
+      "checkedAt": "2026-12-25T17:43:08.819Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-25T10:26:03.265Z"
+      "checkedAt": "2026-12-25T17:43:08.819Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-25T10:26:03.265Z"
+      "checkedAt": "2026-12-25T17:43:08.819Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-25T10:26:03.265Z"
+      "checkedAt": "2026-12-25T17:43:08.819Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-25T10:26:03.265Z"
+      "checkedAt": "2026-12-25T17:43:08.819Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-25T10:26:03.265Z"
+      "checkedAt": "2026-12-25T17:43:08.819Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-25T10:26:03.265Z"
+      "checkedAt": "2026-12-25T17:43:08.819Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-25T10:26:03.265Z"
+      "checkedAt": "2026-12-25T17:43:08.819Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-25T10:26:03.265Z"
+      "checkedAt": "2026-12-25T17:43:08.819Z"
     }
   },
   "entries": [
+    {
+      "id": "deepseek-2026-12-25",
+      "product": "deepseek",
+      "version": "",
+      "date": "2026-12-25",
+      "publishedAt": null,
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/#%E6%97%B6%E9%97%B4-2026-12-25",
+      "highlights": [
+        "Search API 支持图片搜索"
+      ],
+      "firstSeenAt": "2026-12-25T17:43:08.819Z",
+      "digest": "cf567175cdf2097aa5fa604405239dab5077e32a5ed9792e8f496a46f4c8e9c9",
+      "guide": {
+        "kind": "ai",
+        "title": "Search API 支持图片搜索",
+        "summary": "Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供支持：支持以文搜图与以图搜图，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索。结果包含图片与文字，计费标准与文本搜索一致。使用方式见网页搜索指南。",
+        "audience": "DeepSeek API 用户",
+        "action": "启用 Search API 的图片搜索功能，通过网页搜索指南了解使用方式。",
+        "basis": "Search API 支持图片搜索。Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供支持：支持以文搜图与以图搜图，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索。结果包含图片与文字，计费标准与文本搜索一致。使用方式见网页搜索指南。",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "ollama-v0.40.26",
       "product": "ollama",
