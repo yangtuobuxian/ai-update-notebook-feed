@@ -1,45 +1,72 @@
 {
-  "capturedAt": "2026-12-24T22:50:46.300Z",
-  "checkedAt": "2026-12-24T22:50:46.300Z",
+  "capturedAt": "2026-12-25T03:03:16.458Z",
+  "checkedAt": "2026-12-25T03:03:16.458Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-24T22:50:46.300Z"
+      "checkedAt": "2026-12-25T03:03:16.458Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-24T22:50:46.300Z"
+      "checkedAt": "2026-12-25T03:03:16.458Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-24T22:50:46.300Z"
+      "checkedAt": "2026-12-25T03:03:16.458Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-24T22:50:46.300Z"
+      "checkedAt": "2026-12-25T03:03:16.458Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-24T22:50:46.300Z"
+      "checkedAt": "2026-12-25T03:03:16.458Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-24T22:50:46.300Z"
+      "checkedAt": "2026-12-25T03:03:16.458Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-24T22:50:46.300Z"
+      "checkedAt": "2026-12-25T03:03:16.458Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-24T22:50:46.300Z"
+      "checkedAt": "2026-12-25T03:03:16.458Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-24T22:50:46.300Z"
+      "checkedAt": "2026-12-25T03:03:16.458Z"
     }
   },
   "entries": [
+    {
+      "id": "ollama-v0.40.26",
+      "product": "ollama",
+      "version": "0.40.26",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T04:43:37Z",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+      "highlights": [
+        "More reliable tool calling with Muse Glimmer 1.0 and 1.5",
+        "Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back",
+        "Faster streaming of long responses through the OpenAI-compatible Responses API"
+      ],
+      "firstSeenAt": "2026-12-25T03:03:16.458Z",
+      "digest": "cc2419db859278d07fded0adf1de746fcf67121a18a057a3e8087be6be644707",
+      "guide": {
+        "kind": "ai",
+        "title": "Muse Glimmer 1.0 和 1.5 提升工具调用可靠性",
+        "summary": "Muse Glimmer 1.0 和 1.5 通过更可靠的工具调用功能，增强了模型在复杂任务中的表现。该功能支持更精确的指令执行，并允许用户通过更直观的界面进行交互。",
+        "audience": "Ollama 用户",
+        "action": "启用 Muse Glimmer 1.0 或 1.5 的工具调用功能，以提升模型在复杂任务中的执行能力。",
+        "basis": "More reliable tool calling with Muse Glimmer 1.0 and 1.5",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
     {
       "id": "claude-v2.1.358",
       "product": "claude",
