@@ -1,42 +1,42 @@
 {
-  "capturedAt": "2026-12-28T06:22:04.432Z",
-  "checkedAt": "2026-12-28T06:22:04.432Z",
+  "capturedAt": "2026-12-28T17:44:48.471Z",
+  "checkedAt": "2026-12-28T17:44:48.471Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-28T06:22:04.432Z"
+      "checkedAt": "2026-12-28T17:44:48.471Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-28T06:22:04.432Z"
+      "checkedAt": "2026-12-28T17:44:48.471Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-28T06:22:04.432Z"
+      "checkedAt": "2026-12-28T17:44:48.471Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-28T06:22:04.432Z"
+      "checkedAt": "2026-12-28T17:44:48.471Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-28T06:22:04.432Z"
+      "checkedAt": "2026-12-28T17:44:48.471Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-28T06:22:04.432Z"
+      "checkedAt": "2026-12-28T17:44:48.471Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-28T06:22:04.432Z"
+      "checkedAt": "2026-12-28T17:44:48.471Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-28T06:22:04.432Z"
+      "checkedAt": "2026-12-28T17:44:48.471Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-28T06:22:04.432Z"
+      "checkedAt": "2026-12-28T17:44:48.471Z"
     }
   },
   "entries": [
@@ -1165,6 +1165,31 @@
         "audience": "Claude Code用户",
         "action": "在/code-review中启用对REVIEW.md文件的支持",
         "basis": "Added REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository's default branch",
+        "format": 5
+      },
+      "attempts": 0,
+      "nextTry": 0,
+      "attemptFormat": 5
+    },
+    {
+      "id": "kimi-2026-12",
+      "product": "kimi",
+      "date": "2026-12",
+      "version": "",
+      "publishedAt": null,
+      "url": "https://platform.kimi.com/docs/changelog#2026%E5%B9%B412%E6%9C%88",
+      "highlights": [
+        "Kimi K3.2 Flash 模型上线"
+      ],
+      "firstSeenAt": "2026-12-28T17:44:48.471Z",
+      "digest": "70d3fcaccf1164c3020adf0631b6b6e940037fc9c5bce1ca6eb9a9e1d602b27e",
+      "guide": {
+        "kind": "ai",
+        "title": "Kimi 推出首个 Flash 模型 kimi-k3.2-flash",
+        "summary": "Kimi K3.2 Flash 模型上线。Kimi 首个 Flash 模型 kimi-k3.2-flash 发布，支持 100 万 tokens 上下文窗口与原生图片、视频输入，主打速度、成本和性能平衡。",
+        "audience": "Kimi 用户",
+        "action": "启用 Kimi 的 Flash 模型 kimi-k3.2-flash，以利用其 100 万 tokens 上下文窗口和原生图片、视频输入功能。",
+        "basis": "Kimi K3.2 Flash 模型上线。Kimi 首个 Flash 模型 kimi-k3.2-flash 发布，支持 100 万 tokens 上下文窗口与原生图片、视频输入，主打速度、成本和性能平衡。",
         "format": 5
       },
       "attempts": 0,
