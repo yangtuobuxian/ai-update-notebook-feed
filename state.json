@@ -1,42 +1,42 @@
 {
-  "capturedAt": "2026-12-31T02:39:40.069Z",
-  "checkedAt": "2026-12-31T02:39:40.069Z",
+  "capturedAt": "2026-12-31T10:49:04.515Z",
+  "checkedAt": "2026-12-31T10:49:04.515Z",
   "sources": {
     "codex": {
       "available": true,
-      "checkedAt": "2026-12-31T02:39:40.069Z"
+      "checkedAt": "2026-12-31T10:49:04.515Z"
     },
     "deepseek": {
       "available": true,
-      "checkedAt": "2026-12-31T02:39:40.069Z"
+      "checkedAt": "2026-12-31T10:49:04.515Z"
     },
     "claude": {
       "available": true,
-      "checkedAt": "2026-12-31T02:39:40.069Z"
+      "checkedAt": "2026-12-31T10:49:04.515Z"
     },
     "ollama": {
       "available": true,
-      "checkedAt": "2026-12-31T02:39:40.069Z"
+      "checkedAt": "2026-12-31T10:49:04.515Z"
     },
     "glm": {
       "available": true,
-      "checkedAt": "2026-12-31T02:39:40.069Z"
+      "checkedAt": "2026-12-31T10:49:04.515Z"
     },
     "kimi": {
       "available": true,
-      "checkedAt": "2026-12-31T02:39:40.069Z"
+      "checkedAt": "2026-12-31T10:49:04.515Z"
     },
     "qwen": {
       "available": true,
-      "checkedAt": "2026-12-31T02:39:40.069Z"
+      "checkedAt": "2026-12-31T10:49:04.515Z"
     },
     "seed": {
       "available": true,
-      "checkedAt": "2026-12-31T02:39:40.069Z"
+      "checkedAt": "2026-12-31T10:49:04.515Z"
     },
     "meta": {
       "available": true,
-      "checkedAt": "2026-12-31T02:39:40.069Z"
+      "checkedAt": "2026-12-31T10:49:04.515Z"
     }
   },
   "entries": [
@@ -1179,17 +1179,18 @@
       "publishedAt": null,
       "url": "https://platform.kimi.com/docs/changelog#2026%E5%B9%B412%E6%9C%88",
       "highlights": [
+        "Tier0 速率限制提升",
         "Kimi K3.2 Flash 模型上线"
       ],
       "firstSeenAt": "2026-12-28T17:44:48.471Z",
-      "digest": "70d3fcaccf1164c3020adf0631b6b6e940037fc9c5bce1ca6eb9a9e1d602b27e",
+      "digest": "3252eca7c52b0470f1be88b1fc127ef9a0a04eb3d544e083750149d31c6f7c4d",
       "guide": {
         "kind": "ai",
-        "title": "Kimi 推出首个 Flash 模型 kimi-k3.2-flash",
-        "summary": "Kimi K3.2 Flash 模型上线。Kimi 首个 Flash 模型 kimi-k3.2-flash 发布，支持 100 万 tokens 上下文窗口与原生图片、视频输入，主打速度、成本和性能平衡。",
-        "audience": "Kimi 用户",
-        "action": "启用 Kimi 的 Flash 模型 kimi-k3.2-flash，以利用其 100 万 tokens 上下文窗口和原生图片、视频输入功能。",
-        "basis": "Kimi K3.2 Flash 模型上线。Kimi 首个 Flash 模型 kimi-k3.2-flash 发布，支持 100 万 tokens 上下文窗口与原生图片、视频输入，主打速度、成本和性能平衡。",
+        "title": "Kimi Tier0 速率限制提升",
+        "summary": "Kimi Tier0 账户的并发额度由 1 提升至 3，RPM 由 3 提升至 10，TPD 调整为 Unlimited；TPM（500,000）、联网搜索 QPS（1）和充值门槛保持不变。新用户与存量 Tier0 用户同时生效。",
+        "audience": "Kimi 产品用户",
+        "action": "提升 Tier0 账户的并发额度、RPM 和 TPD 限制。",
+        "basis": "Tier0 速率限制提升。Tier0 账户的并发额度由 1 提升至 3，RPM 由 3 提升至 10，TPD 调整为 Unlimited；TPM（500,000）、联网搜索 QPS（1）和充值门槛保持不变。新用户与存量 Tier0 用户同时生效。",
         "format": 5
       },
       "attempts": 0,
